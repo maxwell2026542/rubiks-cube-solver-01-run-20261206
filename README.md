@@ -1,3 +1,9 @@
+[![make.fun](https://make.fun/badge/rubiks-cube-solver-01-run-20261206.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/maxwell2026542/rubiks-cube-solver-01-run-20261206/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/maxwell2026542/rubiks-cube-solver-01-run-20261206/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
+
+[Enter this bounty on make.fun](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
+
 # Rubik's Cube solver — make.fun entry
 
 Competition: **rubiks-cube-solver-01-run-20261206** — "Build the best Rubik's
